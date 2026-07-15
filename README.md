@@ -22,7 +22,6 @@
 - ⚙️ Most comfortable near the OS layer — concurrency, memory, file I/O, Linux internals
 - 🌱 Currently going deep on **distributed storage & parallel file systems**
 - 🧩 I build to learn: desktop apps, code judges, embedded devices, ML pipelines
-- ✍️ Away from the keyboard: Punjabi & Urdu poetry
 
 ---
 
@@ -60,13 +59,6 @@
 **🎙️ [Voice Navigation Kiosk](https://github.com/Gurjoban0004/Smart-Nav)** — Real-time voice interface on **Raspberry Pi + ESP32** (Whisper STT + edge_tts). Multithreaded audio pipeline debugged down to startup-latency timing.
 
 ---
-
-### GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Gurjoban0004&show_icons=true&hide_border=true&theme=tokyonight" alt="stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gurjoban0004&layout=compact&hide_border=true&theme=tokyonight" alt="top langs">
-</p>
 
 <!--
   Tip: the top-languages card reflects repo bytes, so HTML/CSS from old web repos can dominate.
